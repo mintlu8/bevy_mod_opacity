@@ -44,6 +44,7 @@ pub use ui::UiOpacity;
 
 /// [`Component`] of opacity of this entity and its children.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd)]
+#[cfg_attr(feature = "reflect", derive(bevy::prelude::Reflect))]
 enum WhenTransparent {
     None,
     Despawn,
